@@ -1,0 +1,19 @@
+﻿<Application x:Class="CRMdesktop.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:CRMdesktop.Infrastructure"
+             StartupUri="Views/Windows/MainWindow.xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="./Styles/Controls/Buttons.xaml"/>
+                <ResourceDictionary Source="./Styles/Controls/TextBlocks.xaml"/>
+                <ResourceDictionary Source="./Styles/Controls/Borders.xaml"/>
+                <ResourceDictionary Source="./Styles/AppStyles.xaml"/>
+                <ResourceDictionary Source="./Styles/AppColors.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+
+            <local:DI x:Key="DI"/>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

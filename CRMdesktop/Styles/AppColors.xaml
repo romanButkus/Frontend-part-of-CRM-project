@@ -1,0 +1,12 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    >
+    <SolidColorBrush x:Key="Background" Color="#1d1f23"/>
+    <SolidColorBrush x:Key="BackgroundHover" Color="#191b1e"/>
+    <SolidColorBrush x:Key="LightBlue" Color="#00cbde"/>
+    <SolidColorBrush x:Key="Yellow" Color="#aede00"/>
+    <SolidColorBrush x:Key="Gray" Color="#2d373b"/>
+    <SolidColorBrush x:Key="Red" Color="#ff1605"/>
+    <SolidColorBrush x:Key="NavigationHover" Color="#2b2f36"/>
+
+</ResourceDictionary>
