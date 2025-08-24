@@ -10,11 +10,11 @@ none
 false
 TRACE;DEBUG;NET;NET9_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
 D:\Programming\CSharp\CRMProj\frontend\Desktop\CRMdesktop\CRMdesktop\App.xaml
-8204418755
+9271985288
 
-132091682512
-206-1902283445
-Styles\AppColors.xaml;Styles\AppStyles.xaml;Styles\Controls\Borders.xaml;Styles\Controls\Buttons.xaml;Styles\Controls\TextBlocks.xaml;Views\Pages\Employers.xaml;Views\Pages\Outlets.xaml;Views\Windows\MainWindow.xaml;
+16975140752
+206-636377384
+Styles\AppColors.xaml;Styles\AppStyles.xaml;Styles\DarkTheme\Controls\Buttons\DarkThemeButtons.xaml;Styles\DarkTheme\Controls\ComboBoxStyle.xaml;Styles\LightTheme\Controls\Buttons\LightThemeButtons.xaml;Views\Pages\Employers.xaml;Views\Pages\Outlets.xaml;Views\Pages\Settings.xaml;Views\Windows\MainWindow.xaml;
 
-True
+False
 

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CRMdesktop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4f4ce0915c75e6301b5d88ee0c55065c950eecfe")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0652ade712f55fbc90eee36be0a30ee664f9b7f5")]
 [assembly: System.Reflection.AssemblyProductAttribute("CRMdesktop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CRMdesktop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -2,7 +2,7 @@
 
 namespace CRMdesktop.Infrastructure
 {
-    internal class Navigator
+    public class Navigator
     {
         public Frame Frame { get; private set; }
 

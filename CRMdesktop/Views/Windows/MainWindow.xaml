@@ -13,25 +13,31 @@
         AllowsTransparency="True"
         Background="{x:Null}"
         WindowStartupLocation="CenterScreen"
-        WindowStyle="None">
+        WindowStyle="None"
+        ResizeMode="CanResizeWithGrip">
     <Border Background="{StaticResource Background}" CornerRadius="10">
 
         <Grid>
+            
             <Frame NavigationUIVisibility="Hidden"
-                   Content="{Binding Navigator.Frame.Content}"/>
+                   Content="{Binding Navigator.Frame.Content}"
+                   Margin="65 40 60 0"/>
 
             <StackPanel Style="{StaticResource WindowNavigationPanel}">
                 <Button Style="{DynamicResource CloseButton}" 
                         Content="{md:PackIcon Kind=CloseBold}"
-                        Command="{Binding CloseAppCommand}"/>
+                        Command="{Binding CloseAppCommand}"
+                        CommandParameter="{Binding RelativeSource={RelativeSource AncestorType=Border}}"/>
                 
                 <Button Style="{DynamicResource FullScreenButton}" 
                         Content="{md:PackIcon Kind=WindowMaximize}"
-                        Command="{Binding MaximizeWindowCommand}"/>
+                        Command="{Binding MaximizeWindowCommand}"
+                        CommandParameter="{Binding RelativeSource={RelativeSource AncestorType=Border}}"/>
                 
                 <Button Style="{DynamicResource ToWindowButton}"
                         Content="{md:PackIcon Kind=WindowMinimize}"
-                        Command="{Binding MinimizeWindowCommand}"/>
+                        Command="{Binding MinimizeWindowCommand}"
+                        CommandParameter="{Binding RelativeSource={RelativeSource AncestorType=Border}}"/>
             </StackPanel>
             
             <StackPanel Style="{StaticResource Menu}">
@@ -42,14 +48,11 @@
                              Content="{md:PackIcon Kind=StoreOutline,Size=30}"
                              Command="{Binding NavigateToOutletsPage}"/>
                 <RadioButton Style="{StaticResource MenuButtons}"  
-                             Content="{md:PackIcon Kind=SettingsOutline,Size=30}"/>
+                             Content="{md:PackIcon Kind=SettingsOutline,Size=30}"
+                             Command="{Binding NavigateToSettingsPage}"/>
             </StackPanel>
             
-            
-            
         </Grid>
-
-        
 
     </Border>
 </Window>

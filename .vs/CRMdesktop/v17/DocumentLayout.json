@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programming\\CSharp\\CRMProj\\frontend\\Desktop\\CRMdesktop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A3FCE18E-2FD9-46C7-A443-230E1D70969C}|CRMdesktop\\CRMdesktop.csproj|d:\\programming\\csharp\\crmproj\\frontend\\desktop\\crmdesktop\\crmdesktop\\views\\windows\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A3FCE18E-2FD9-46C7-A443-230E1D70969C}|CRMdesktop\\CRMdesktop.csproj|solutionrelative:crmdesktop\\views\\windows\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3FCE18E-2FD9-46C7-A443-230E1D70969C}|CRMdesktop\\CRMdesktop.csproj|d:\\programming\\csharp\\crmproj\\frontend\\desktop\\crmdesktop\\crmdesktop\\styles\\darktheme\\controls\\buttons\\darkthemebuttons.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A3FCE18E-2FD9-46C7-A443-230E1D70969C}|CRMdesktop\\CRMdesktop.csproj|solutionrelative:crmdesktop\\styles\\darktheme\\controls\\buttons\\darkthemebuttons.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3FCE18E-2FD9-46C7-A443-230E1D70969C}|CRMdesktop\\CRMdesktop.csproj|d:\\programming\\csharp\\crmproj\\frontend\\desktop\\crmdesktop\\crmdesktop\\viewmodels\\pages\\employersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3FCE18E-2FD9-46C7-A443-230E1D70969C}|CRMdesktop\\CRMdesktop.csproj|solutionrelative:crmdesktop\\viewmodels\\pages\\employersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3FCE18E-2FD9-46C7-A443-230E1D70969C}|CRMdesktop\\CRMdesktop.csproj|d:\\programming\\csharp\\crmproj\\frontend\\desktop\\crmdesktop\\crmdesktop\\views\\pages\\employers.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A3FCE18E-2FD9-46C7-A443-230E1D70969C}|CRMdesktop\\CRMdesktop.csproj|solutionrelative:crmdesktop\\views\\pages\\employers.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployersViewModel.cs",
+              "DocumentMoniker": "D:\\Programming\\CSharp\\CRMProj\\frontend\\Desktop\\CRMdesktop\\CRMdesktop\\ViewModels\\Pages\\EmployersViewModel.cs",
+              "RelativeDocumentMoniker": "CRMdesktop\\ViewModels\\Pages\\EmployersViewModel.cs",
+              "ToolTip": "D:\\Programming\\CSharp\\CRMProj\\frontend\\Desktop\\CRMdesktop\\CRMdesktop\\ViewModels\\Pages\\EmployersViewModel.cs",
+              "RelativeToolTip": "CRMdesktop\\ViewModels\\Pages\\EmployersViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T09:06:49.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DarkThemeButtons.xaml",
+              "DocumentMoniker": "D:\\Programming\\CSharp\\CRMProj\\frontend\\Desktop\\CRMdesktop\\CRMdesktop\\Styles\\DarkTheme\\Controls\\Buttons\\DarkThemeButtons.xaml",
+              "RelativeDocumentMoniker": "CRMdesktop\\Styles\\DarkTheme\\Controls\\Buttons\\DarkThemeButtons.xaml",
+              "ToolTip": "D:\\Programming\\CSharp\\CRMProj\\frontend\\Desktop\\CRMdesktop\\CRMdesktop\\Styles\\DarkTheme\\Controls\\Buttons\\DarkThemeButtons.xaml",
+              "RelativeToolTip": "CRMdesktop\\Styles\\DarkTheme\\Controls\\Buttons\\DarkThemeButtons.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-08T07:34:39.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employers.xaml",
+              "DocumentMoniker": "D:\\Programming\\CSharp\\CRMProj\\frontend\\Desktop\\CRMdesktop\\CRMdesktop\\Views\\Pages\\Employers.xaml",
+              "RelativeDocumentMoniker": "CRMdesktop\\Views\\Pages\\Employers.xaml",
+              "ToolTip": "D:\\Programming\\CSharp\\CRMProj\\frontend\\Desktop\\CRMdesktop\\CRMdesktop\\Views\\Pages\\Employers.xaml",
+              "RelativeToolTip": "CRMdesktop\\Views\\Pages\\Employers.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-07T15:05:56.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Programming\\CSharp\\CRMProj\\frontend\\Desktop\\CRMdesktop\\CRMdesktop\\Views\\Windows\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "CRMdesktop\\Views\\Windows\\MainWindow.xaml",
+              "ToolTip": "D:\\Programming\\CSharp\\CRMProj\\frontend\\Desktop\\CRMdesktop\\CRMdesktop\\Views\\Windows\\MainWindow.xaml",
+              "RelativeToolTip": "CRMdesktop\\Views\\Windows\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-02T10:51:32.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

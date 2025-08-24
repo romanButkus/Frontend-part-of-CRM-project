@@ -3,7 +3,7 @@ using System.Runtime.CompilerServices;
 
 namespace CRMdesktop.Infrastructure
 {
-    internal class Notifier : INotifyPropertyChanged
+    public class Notifier : INotifyPropertyChanged
     {
         public event PropertyChangedEventHandler? PropertyChanged;
 

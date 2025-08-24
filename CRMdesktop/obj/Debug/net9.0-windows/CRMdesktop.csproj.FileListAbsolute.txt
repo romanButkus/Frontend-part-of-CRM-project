@@ -24,9 +24,6 @@ D:\Programming\CSharp\CRMProj\frontend\Desktop\CRMdesktop\CRMdesktop\bin\Debug\n
 D:\Programming\CSharp\CRMProj\frontend\Desktop\CRMdesktop\CRMdesktop\bin\Debug\net9.0-windows\Microsoft.Xaml.Behaviors.dll
 D:\Programming\CSharp\CRMProj\frontend\Desktop\CRMdesktop\CRMdesktop\obj\Debug\net9.0-windows\CRMdesktop.csproj.AssemblyReference.cache
 D:\Programming\CSharp\CRMProj\frontend\Desktop\CRMdesktop\CRMdesktop\obj\Debug\net9.0-windows\Styles\AppStyles.baml
-D:\Programming\CSharp\CRMProj\frontend\Desktop\CRMdesktop\CRMdesktop\obj\Debug\net9.0-windows\Styles\Controls\Borders.baml
-D:\Programming\CSharp\CRMProj\frontend\Desktop\CRMdesktop\CRMdesktop\obj\Debug\net9.0-windows\Styles\Controls\Buttons.baml
-D:\Programming\CSharp\CRMProj\frontend\Desktop\CRMdesktop\CRMdesktop\obj\Debug\net9.0-windows\Styles\Controls\TextBlocks.baml
 D:\Programming\CSharp\CRMProj\frontend\Desktop\CRMdesktop\CRMdesktop\obj\Debug\net9.0-windows\Views\Windows\MainWindow.g.cs
 D:\Programming\CSharp\CRMProj\frontend\Desktop\CRMdesktop\CRMdesktop\obj\Debug\net9.0-windows\App.baml
 D:\Programming\CSharp\CRMProj\frontend\Desktop\CRMdesktop\CRMdesktop\obj\Debug\net9.0-windows\Views\Windows\MainWindow.baml
@@ -39,3 +36,7 @@ D:\Programming\CSharp\CRMProj\frontend\Desktop\CRMdesktop\CRMdesktop\obj\Debug\n
 D:\Programming\CSharp\CRMProj\frontend\Desktop\CRMdesktop\CRMdesktop\obj\Debug\net9.0-windows\Views\Pages\Outlets.g.cs
 D:\Programming\CSharp\CRMProj\frontend\Desktop\CRMdesktop\CRMdesktop\obj\Debug\net9.0-windows\Views\Pages\Employers.baml
 D:\Programming\CSharp\CRMProj\frontend\Desktop\CRMdesktop\CRMdesktop\obj\Debug\net9.0-windows\Views\Pages\Outlets.baml
+D:\Programming\CSharp\CRMProj\frontend\Desktop\CRMdesktop\CRMdesktop\obj\Debug\net9.0-windows\Styles\DarkTheme\Controls\Buttons\DarkThemeButtons.baml
+D:\Programming\CSharp\CRMProj\frontend\Desktop\CRMdesktop\CRMdesktop\obj\Debug\net9.0-windows\Styles\LightTheme\Controls\Buttons\LightThemeButtons.baml
+D:\Programming\CSharp\CRMProj\frontend\Desktop\CRMdesktop\CRMdesktop\obj\Debug\net9.0-windows\Views\Pages\Settings.g.cs
+D:\Programming\CSharp\CRMProj\frontend\Desktop\CRMdesktop\CRMdesktop\obj\Debug\net9.0-windows\Views\Pages\Settings.baml

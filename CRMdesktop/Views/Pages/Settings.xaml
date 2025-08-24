@@ -1,0 +1,28 @@
+﻿<Page x:Class="CRMdesktop.Views.Pages.Settings"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:CRMdesktop.Views.Pages"
+      xmlns:md="http://materialdesigninxaml.net/winfx/xaml/themes"
+      DataContext="{Binding Source={StaticResource DI}, Path=MainViewModel}"
+      mc:Ignorable="d"
+      Title="Settings"
+      Background="{x:Null}"
+      Height="300"
+      Width="400">
+
+    <Border Background="{StaticResource Background}" CornerRadius="10">
+        <Grid>
+            <StackPanel Style="{StaticResource Menu}">
+                <RadioButton Style="{DynamicResource MenuButtons}"
+                        Content="{md:PackIcon Kind=ThemeLightDark}"
+                        Command="{Binding ChangeThemeCommand}">
+
+                </RadioButton>
+            </StackPanel>
+            
+        </Grid>
+    </Border>
+
+</Page>
